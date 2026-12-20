@@ -11,10 +11,10 @@ export const navLinks = [
 
 export const contact = {
   name: "White Bridge Villa and Resort",
-  phone: "+94 77 132 8518",
-  phoneHref: "tel:+94771328518",
-  whatsappNumber: "94771328518", // international format, digits only
-  whatsapp: "https://wa.me/94771328518?text=Hello%20White%20Bridge%20Villa%20and%20Resort%2C%20I%27d%20like%20to%20enquire%20about%20a%20stay.",
+  phone: "+94 77 135 8518",
+  phoneHref: "tel:+94771358518",
+  whatsappNumber: "94771358518", // international format, digits only
+  whatsapp: "https://wa.me/94771358518?text=Hello%20White%20Bridge%20Villa%20and%20Resort%2C%20I%27d%20like%20to%20enquire%20about%20a%20stay.",
   email: "kavinfernando82@gmail.com",
   address: "White Bridge House & Resort, Siripathi Road, Kaluwamodara, Sri Lanka",
 };
