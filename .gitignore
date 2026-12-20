@@ -5,3 +5,6 @@ out
 next-env.d.ts
 *.tsbuildinfo
 .DS_Store
+
+# local editor / Claude preview config
+.claude/
